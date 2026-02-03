@@ -1,0 +1,35 @@
+{
+  "name": "growthos-2026",
+  "version": "1.0.0",
+  "description": "个人成长计划追踪 + 小组互助监督 + 知识沉淀共享平台",
+  "main": "index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd backend && python app.py",
+    "client": "cd frontend && vite",
+    "start": "node dist/server.js",
+    "build": "npm run build:client && npm run build:server",
+    "build:client": "cd frontend && vite build",
+    "build:server": "babel backend -d dist --copy-files",
+    "deploy": "bash scripts/deploy.sh"
+  },
+  "keywords": [
+    "personal-growth",
+    "planning",
+    "collaboration",
+    "knowledge-management",
+    "aliyun-serverless"
+  ],
+  "author": "Zzaki111",
+  "license": "MIT",
+  "devDependencies": {
+    "@babel/cli": "^7.22.0",
+    "@babel/core": "^7.22.0",
+    "@babel/preset-env": "^7.22.0",
+    "concurrently": "^8.0.1"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "axios": "^1.4.0"
+  }
+}
